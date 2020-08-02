@@ -1,0 +1,1 @@
+2013 - 2020 © MineAcademy | [Code Own Plugins, Build Unique Servers From The Ground Up](https://mineacademy.org/gf-join)
