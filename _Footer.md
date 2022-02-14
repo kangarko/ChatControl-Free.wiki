@@ -1,1 +1,1 @@
-© MineAcademy | [Code Unique Minecraft Plugins & Servers In 20 Days](https://mineacademy.org/project-orion?st=github&sc=wiki_chatcontrol_fre&utm_source=github&utm_medium=wiki&utm_campaign=chatcontrol_free)
+© MineAcademy | [Code Unique Minecraft Plugins & Servers In 20 Days](https://mineacademy.org/project-orion?st=github&sc=wiki_chatcontrol_free&utm_source=github&utm_medium=wiki&utm_campaign=chatcontrol_free)
